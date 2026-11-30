@@ -16,3 +16,13 @@ poder obtener un trabajo en areas de seguridad ofensiva y desarrollo.
 Tener experiencia suficiente para un mejor trabajo, poder migrar a un nuevo pais donde poder desempeñar mis habilidades
 otenidas y poder continuar con mi vida ahi. Conseguir un salario competitivo un trabajo digno.
 
+
+## BITACORA
+
+### act.0.1
+
+[bitacora/01.md]
+
+### act.0.2
+
+[bitacora/02.md]
