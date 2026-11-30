@@ -1,4 +1,18 @@
-Soy Edgar Ivan Estudiante de tecnologias de la informacion en septimo semestre.
-Tengo como meta ser un desarrollador AppSec, estoy empezando a estudiar para formarme y poder desarrollarme como profecional en esta area.
-Busco poder desenvolverme y ganar experiencia, viajar a otros paises, y poder experimentar nuevos lugares.
+# Presentacion
+
+## ¿Quien soy?
+
+Soy Edgar Ivan Estudio tecnologias de la Informacion.
+
+## Metas: a 12 meses y a 3–5 años.
+
+### Mi meta a 12 meses
+
+Busco desarrollar mis habilidades en la tecnologia a treves de el estudio y la practica, para posteriormente
+poder obtener un trabajo en areas de seguridad ofensiva y desarrollo.
+
+### 3 a 5 años.
+
+Tener experiencia suficiente para un mejor trabajo, poder migrar a un nuevo pais donde poder desempeñar mis habilidades
+otenidas y poder continuar con mi vida ahi. Conseguir un salario competitivo un trabajo digno.
 
