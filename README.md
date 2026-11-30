@@ -21,8 +21,8 @@ otenidas y poder continuar con mi vida ahi. Conseguir un salario competitivo un 
 
 ### act.0.1
 
-[bitacora/01.md]
+[actividad 0.1](bitacora/01.md)
 
 ### act.0.2
 
-[bitacora/02.md]
+[actividad](bitacora/02.md)
